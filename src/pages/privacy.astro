@@ -30,7 +30,9 @@ const footerLinks = [
     <h2 class="mt-10 text-xl font-bold text-heading">1. 我們蒐集的資料</h2>
     <ul class="mt-3 space-y-2 leading-7 list-disc pl-6">
       <li><strong>帳號資料：</strong>Apple 登入識別碼、登入狀態。訪客帳號為匿名識別碼，不含你的真實姓名。</li>
-      <li><strong>你上傳的內容：</strong>照片（含拍攝位置 GPS、拍攝日期）、你填寫的花種、花況與地點名稱。</li>
+      <li><strong>你上傳的內容：</strong>照片（含拍攝位置 GPS、拍攝時間、相機廠牌與型號）、你填寫的花種、花況與地點名稱。</li>
+      <li><strong>購買紀錄：</strong>你購買的方案、App Store 交易編號、購買時間與退款時間。</li>
+      <li><strong>點數與抵用券：</strong>點數的取得、扣回與兌換紀錄，以及你收到與使用的抵用券。</li>
       <li><strong>使用紀錄：</strong>收藏、按讚、瀏覽紀錄等 App 內操作，用於提供服務與防止濫用。</li>
       <li><strong>裝置與診斷資料：</strong>裝置型號、系統版本、當機報告與匿名化使用統計，用於除錯與改善服務。</li>
     </ul>
@@ -38,6 +40,8 @@ const footerLinks = [
     <h2 class="mt-10 text-xl font-bold text-heading">2. 資料的用途</h2>
     <ul class="mt-3 space-y-2 leading-7 list-disc pl-6">
       <li>提供服務：在地圖與地點頁面顯示照片與花況、提供花況預測。</li>
+      <li>計算付費方案的有效期間、處理退款與恢復購買。</li>
+      <li>計算上傳照片的點數、防止重複上傳同一張照片。</li>
       <li>訓練與改善花種、花況辨識模型及花期預測。</li>
       <li>審核內容、維護服務安全、防止濫用。</li>
       <li>分析使用情形、改善服務品質。</li>
@@ -51,7 +55,8 @@ const footerLinks = [
     <h2 class="mt-10 text-xl font-bold text-heading">4. 資料保存期間</h2>
     <ul class="mt-3 space-y-2 leading-7 list-disc pl-6">
       <li>你刪除照片後，該照片不再對其他使用者顯示，我們也不再用它進行新的預測或訓練；備份中的資料依備份週期自然淘汰。</li>
-      <li>帳號刪除後，與該帳號直接關聯的個人資料（照片、收藏、按讚紀錄）將立即刪除或匿名化；備份中的資料依備份週期自然淘汰。</li>
+      <li>帳號刪除後，與該帳號直接關聯的個人資料（照片、收藏、按讚紀錄、點數與抵用券）將立即刪除或匿名化；備份中的資料依備份週期自然淘汰。</li>
+      <li>帳號刪除後，購買紀錄（方案、交易編號、購買與退款時間）會保留，但不再連結到你的帳號。保留是為了讓你之後可以恢復購買，並防止已退款的方案重新生效。</li>
     </ul>
 
     <h2 class="mt-10 text-xl font-bold text-heading">5. 你的權利</h2>
@@ -62,7 +67,7 @@ const footerLinks = [
     <h2 class="mt-10 text-xl font-bold text-heading">6. 第三方服務</h2>
     <p class="mt-3 leading-7">
       本服務透過 Apple（登入與付費）、Supabase（身分驗證與資料儲存）提供部分功能，這些服務有各自的隱私權政策。付費透過 Apple 的 App Store
-      處理，付款資訊由 Apple 處理，我們不會收到你的信用卡資料。
+      處理，付款資訊由 Apple 處理，我們不會收到你的信用卡資料。購買時，我們會把你的會員識別碼提供給 Apple，用來確認購買屬於哪個帳號。
     </p>
 
     <h2 class="mt-10 text-xl font-bold text-heading">7. 政策修改</h2>
